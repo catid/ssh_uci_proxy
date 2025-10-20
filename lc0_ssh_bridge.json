@@ -1,0 +1,7 @@
+{
+  "host": "ripper2.lan",
+  "user": "catid",
+  "remote_cmd": "/home/catid/sources/lc0/build/release/lc0 --backend=multiplexing --backend-opts=\"(backend=cuda-fp16,gpu=0),(backend=cuda-fp16,gpu=1),(backend=cuda-fp16,gpu=2),(backend=cuda-fp16,gpu=3)\" --weights=/home/catid/sources/lc0/weights/BT4-1024x15x32h-swa-6147500.pb.gz -t 128",
+  "stderr_to_stdout": false,
+  "debug_message_boxes": false
+}
